@@ -1,12 +1,12 @@
 {
   "user": "vikrambtech2025-png",
-  "generated_at": "2026-12-18T12:57:44Z",
+  "generated_at": "2026-12-19T12:26:25Z",
   "stats": {
-    "repos": 191,
+    "repos": 190,
     "followers": 7,
     "following": 26,
     "stars": 0,
-    "contributions": 550,
+    "contributions": 487,
     "current_streak": 0,
     "longest_streak": 5
   },
@@ -53,7 +53,7 @@
     },
     {
       "name": "Java",
-      "bytes": 14136
+      "bytes": 8008
     },
     {
       "name": "Makefile",
@@ -81,13 +81,6 @@
       "language": "Python",
       "stars": 0,
       "url": "https://github.com/vikrambtech2025-png/faculty-q"
-    },
-    {
-      "name": "DAA-activity-4",
-      "description": "DAA activity 4",
-      "language": "Java",
-      "stars": 0,
-      "url": "https://github.com/vikrambtech2025-png/DAA-activity-4"
     },
     {
       "name": "agentic-rag",
@@ -144,6 +137,13 @@
       "language": "Python",
       "stars": 0,
       "url": "https://github.com/vikrambtech2025-png/email-agent"
+    },
+    {
+      "name": "citecheck",
+      "description": "A research agent where every citation is programmatically verified. Hand-rolled tool loop, guardrails at the capability layer, and an eval suite that publishes its own failures. Runs on a 6 GB GPU with no API key.",
+      "language": "Python",
+      "stars": 0,
+      "url": "https://github.com/vikrambtech2025-png/citecheck"
     }
   ]
 }
