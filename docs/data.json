@@ -1,35 +1,35 @@
 {
   "user": "vikrambtech2025-png",
-  "generated_at": "2026-12-19T12:26:25Z",
+  "generated_at": "2026-12-20T12:32:29Z",
   "stats": {
-    "repos": 190,
+    "repos": 10,
     "followers": 7,
     "following": 26,
     "stars": 0,
-    "contributions": 487,
-    "current_streak": 0,
-    "longest_streak": 5
+    "contributions": 68,
+    "current_streak": 1,
+    "longest_streak": 3
   },
   "languages": [
     {
       "name": "Jupyter Notebook",
-      "bytes": 85534574
+      "bytes": 87592190
     },
     {
       "name": "Python",
-      "bytes": 3713794
+      "bytes": 3787620
     },
     {
       "name": "JavaScript",
-      "bytes": 84733
+      "bytes": 150282
     },
     {
       "name": "HTML",
-      "bytes": 77292
+      "bytes": 91191
     },
     {
       "name": "Dockerfile",
-      "bytes": 77024
+      "bytes": 77896
     },
     {
       "name": "Dart",
@@ -37,15 +37,15 @@
     },
     {
       "name": "TypeScript",
-      "bytes": 37813
+      "bytes": 60408
+    },
+    {
+      "name": "CSS",
+      "bytes": 33882
     },
     {
       "name": "C++",
       "bytes": 24540
-    },
-    {
-      "name": "CSS",
-      "bytes": 22569
     },
     {
       "name": "CMake",
@@ -83,13 +83,6 @@
       "url": "https://github.com/vikrambtech2025-png/faculty-q"
     },
     {
-      "name": "agentic-rag",
-      "description": null,
-      "language": "Python",
-      "stars": 0,
-      "url": "https://github.com/vikrambtech2025-png/agentic-rag"
-    },
-    {
       "name": "period-timer-flutter",
       "description": null,
       "language": "Dart",
@@ -111,20 +104,6 @@
       "url": "https://github.com/vikrambtech2025-png/class-completion-time-notifyer-alarm-version"
     },
     {
-      "name": "ClauseLens",
-      "description": "Local-first contract risk analysis tool with evidence verification",
-      "language": "Python",
-      "stars": 0,
-      "url": "https://github.com/vikrambtech2025-png/ClauseLens"
-    },
-    {
-      "name": "faceattend",
-      "description": null,
-      "language": "Python",
-      "stars": 0,
-      "url": "https://github.com/vikrambtech2025-png/faceattend"
-    },
-    {
       "name": "ml-projectyard",
       "description": "ML-ProjectYard - ML service using PyTorch on the Not required (see project). dataset (Gradio app with Docker and tests) - part of the ML-ProjectYard collection",
       "language": "Jupyter Notebook",
@@ -132,18 +111,25 @@
       "url": "https://github.com/vikrambtech2025-png/ml-projectyard"
     },
     {
-      "name": "email-agent",
-      "description": "Local-first, read-only email agent: monitors Gmail, classifies mail, detects deadlines and phishing, and alerts you via desktop/Telegram. 335 tests, deterministic-first analysis.",
-      "language": "Python",
+      "name": "PYTHON-MODULES-TUTORIAL-CODE",
+      "description": "Hands-on Python tutorials - Jupyter notebooks covering NumPy, Pandas and Matplotlib basics for data science",
+      "language": "Jupyter Notebook",
       "stars": 0,
-      "url": "https://github.com/vikrambtech2025-png/email-agent"
+      "url": "https://github.com/vikrambtech2025-png/PYTHON-MODULES-TUTORIAL-CODE"
     },
     {
-      "name": "citecheck",
-      "description": "A research agent where every citation is programmatically verified. Hand-rolled tool loop, guardrails at the capability layer, and an eval suite that publishes its own failures. Runs on a 6 GB GPU with no API key.",
+      "name": "certificates-media",
+      "description": "Hosted certificate images for LinkedIn posts",
+      "language": null,
+      "stars": 0,
+      "url": "https://github.com/vikrambtech2025-png/certificates-media"
+    },
+    {
+      "name": "alpaka-mcp",
+      "description": "MCP server + CLI for Alpaca Trading API \u2014 trade stocks, ETFs, and crypto through AI assistants and the terminal",
       "language": "Python",
       "stars": 0,
-      "url": "https://github.com/vikrambtech2025-png/citecheck"
+      "url": "https://github.com/vikrambtech2025-png/alpaka-mcp"
     }
   ]
 }
