@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 120" width="880" height="120" fill="none" role="img" aria-label="Abstract signal wave">
+  <defs>
+    <linearGradient id="fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#2dd4bf" stop-opacity="0"/>
+      <stop offset=".18" stop-color="#2dd4bf" stop-opacity=".55"/>
+      <stop offset=".5" stop-color="#e2e8f0" stop-opacity=".9"/>
+      <stop offset=".82" stop-color="#818cf8" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#818cf8" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <!-- faint echoes -->
+  <path d="M0 72 q27 -16 55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0" stroke="#64748b" stroke-width="1" opacity=".22"/>
+  <path d="M0 48 q27 16 55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0" stroke="#64748b" stroke-width="1" opacity=".18"/>
+
+  <!-- main signal, slowly breathing -->
+  <path d="M0 60 q27 -30 55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0" stroke="url(#fade)" stroke-width="1.6" stroke-linecap="round">
+    <animate attributeName="opacity" values=".55;1;.55" dur="7s" repeatCount="indefinite"/>
+  </path>
+
+  <!-- a single point travelling along the wave -->
+  <circle r="3.2" fill="#5eead4">
+    <animateMotion dur="11s" repeatCount="indefinite"
+      path="M0 60 q27 -30 55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0 t55 0"/>
+    <animate attributeName="opacity" values="0;.95;.95;0" keyTimes="0;.12;.88;1" dur="11s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- resting point observations -->
+  <circle cx="220" cy="60" r="2" fill="#94a3b8" opacity=".7"/>
+  <circle cx="440" cy="60" r="2" fill="#94a3b8" opacity=".7"/>
+  <circle cx="660" cy="60" r="2" fill="#94a3b8" opacity=".7"/>
+</svg>

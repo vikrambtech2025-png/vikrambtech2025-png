@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200" fill="none" role="img" aria-label="Abstract orbit mark">
+  <!-- core -->
+  <circle cx="100" cy="100" r="5" fill="#e2e8f0"/>
+  <circle cx="100" cy="100" r="11" stroke="#5eead4" stroke-width="1" opacity=".5">
+    <animate attributeName="r" values="9;13;9" dur="6s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values=".55;.2;.55" dur="6s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- three slow orbits -->
+  <g>
+    <ellipse cx="100" cy="100" rx="78" ry="30" stroke="#64748b" stroke-width="1" opacity=".55"/>
+    <ellipse cx="100" cy="100" rx="78" ry="30" stroke="#64748b" stroke-width="1" opacity=".4" transform="rotate(60 100 100)"/>
+    <ellipse cx="100" cy="100" rx="78" ry="30" stroke="#64748b" stroke-width="1" opacity=".28" transform="rotate(120 100 100)"/>
+    <circle cx="178" cy="100" r="3" fill="#5eead4"/>
+    <circle cx="100" cy="100" r="2.4" fill="#a5b4fc" transform="rotate(60 100 100) translate(78 0)"/>
+    <animateTransform attributeName="transform" type="rotate" from="0 100 100" to="360 100 100" dur="48s" repeatCount="indefinite"/>
+  </g>
+</svg>
