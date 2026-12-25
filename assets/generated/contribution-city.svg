@@ -1917,6 +1917,7 @@
 <polygon points="580.0,324.0 588.0,320.0 588.0,332.0 580.0,336.0" fill="#0a1a24"/>
 <g class='wf' style='animation-duration:8.1s;animation-delay:-6.6s'><rect x='582.0' y='326.7' width='1.5' height='2' fill='#ffd98a' opacity='1.00' stroke='none'/><rect x='576.5' y='329.2' width='1.5' height='2' fill='#ffd98a' opacity='1.00' stroke='none'/><rect x='582.0' y='329.2' width='1.5' height='2' fill='#ffd98a' opacity='1.00' stroke='none'/></g>
 </g>
+<rect class='beamup' x='579.0' y='272.0' width='2' height='44' fill='url(#upl)' stroke='none' style='animation-delay:0.00s'/>
 <g data-d='2026-12-12' data-c='0' data-l='0'>
 <polygon points="540.0,320.0 548.0,324.0 540.0,328.0 532.0,324.0" fill="#0d1526"/>
 <polygon points="532.0,324.0 540.0,328.0 540.0,330.0 532.0,326.0" fill="#080e18"/>
@@ -1927,21 +1928,25 @@
 <polygon points="548.0,324.0 556.0,328.0 556.0,330.0 548.0,326.0" fill="#080e18"/>
 <polygon points="556.0,328.0 564.0,324.0 564.0,326.0 556.0,330.0" fill="#0a1220"/>
 </g>
-<g data-d='2026-12-24' data-c='0' data-l='0'>
-<polygon points="572.0,320.0 580.0,324.0 572.0,328.0 564.0,324.0" fill="#0d1526"/>
-<polygon points="564.0,324.0 572.0,328.0 572.0,330.0 564.0,326.0" fill="#080e18"/>
-<polygon points="572.0,328.0 580.0,324.0 580.0,326.0 572.0,330.0" fill="#0a1220"/>
+<g data-d='2026-12-24' data-c='1' data-l='1'>
+<polygon points="572.0,320.0 580.0,324.0 572.0,328.0 564.0,324.0" fill="#12414f"/>
+<polygon points="564.0,324.0 572.0,328.0 572.0,334.0 564.0,330.0" fill="#0b2430"/>
+<polygon points="572.0,328.0 580.0,324.0 580.0,330.0 572.0,334.0" fill="#0a1a24"/>
+<rect x='568.5' y='329.3' width='1.5' height='2' fill='#ffd98a' opacity='1.00' stroke='none'/><rect x='574.0' y='329.3' width='1.5' height='2' fill='#ffd98a' opacity='1.00' stroke='none'/>
 </g>
+<rect class='beamup' x='571.0' y='276.0' width='2' height='44' fill='url(#upl)' stroke='none' style='animation-delay:-0.45s'/>
 <g data-d='2026-12-19' data-c='0' data-l='0'>
 <polygon points="548.0,324.0 556.0,328.0 548.0,332.0 540.0,328.0" fill="#0d1526"/>
 <polygon points="540.0,328.0 548.0,332.0 548.0,334.0 540.0,330.0" fill="#080e18"/>
 <polygon points="548.0,332.0 556.0,328.0 556.0,330.0 548.0,334.0" fill="#0a1220"/>
 </g>
-<g data-d='' data-c='0' data-l='0'>
-<polygon points="564.0,324.0 572.0,328.0 564.0,332.0 556.0,328.0" fill="#0d1526"/>
-<polygon points="556.0,328.0 564.0,332.0 564.0,334.0 556.0,330.0" fill="#080e18"/>
-<polygon points="564.0,332.0 572.0,328.0 572.0,330.0 564.0,334.0" fill="#0a1220"/>
+<g data-d='2026-12-25' data-c='2' data-l='1'>
+<polygon points="564.0,324.0 572.0,328.0 564.0,332.0 556.0,328.0" fill="#12414f"/>
+<polygon points="556.0,328.0 564.0,332.0 564.0,338.0 556.0,334.0" fill="#0b2430"/>
+<polygon points="564.0,332.0 572.0,328.0 572.0,334.0 564.0,338.0" fill="#0a1a24"/>
+<rect x='560.5' y='333.3' width='1.5' height='2' fill='#ffd98a' opacity='1.00' stroke='none'/><rect x='566.0' y='333.3' width='1.5' height='2' fill='#ffd98a' opacity='1.00' stroke='none'/>
 </g>
+<rect class='beamup' x='563.0' y='280.0' width='2' height='44' fill='url(#upl)' stroke='none' style='animation-delay:-0.90s'/>
 <g data-d='' data-c='0' data-l='0'>
 <polygon points="556.0,328.0 564.0,332.0 556.0,336.0 548.0,332.0" fill="#0d1526"/>
 <polygon points="548.0,332.0 556.0,336.0 556.0,338.0 548.0,334.0" fill="#080e18"/>
