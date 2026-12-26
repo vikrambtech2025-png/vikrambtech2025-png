@@ -1,12 +1,12 @@
 {
   "user": "vikrambtech2025-png",
-  "generated_at": "2026-12-25T13:58:45Z",
+  "generated_at": "2026-12-26T13:21:41Z",
   "stats": {
-    "repos": 12,
+    "repos": 13,
     "followers": 7,
     "following": 26,
     "stars": 0,
-    "contributions": 77,
+    "contributions": 79,
     "current_streak": 3,
     "longest_streak": 3
   },
@@ -17,7 +17,7 @@
     },
     {
       "name": "Python",
-      "bytes": 3907761
+      "bytes": 3923579
     },
     {
       "name": "JavaScript",
@@ -57,10 +57,17 @@
     },
     {
       "name": "Makefile",
-      "bytes": 5938
+      "bytes": 6419
     }
   ],
   "repos": [
+    {
+      "name": "production-rag",
+      "description": "Production-ready event-driven RAG service: FastAPI + Inngest + Qdrant + OpenAI + LlamaIndex + Streamlit",
+      "language": "Python",
+      "stars": 0,
+      "url": "https://github.com/vikrambtech2025-png/production-rag"
+    },
     {
       "name": "kalesh-arcade",
       "description": null,
@@ -137,13 +144,6 @@
       "language": null,
       "stars": 0,
       "url": "https://github.com/vikrambtech2025-png/certificates-media"
-    },
-    {
-      "name": "alpaka-mcp",
-      "description": "MCP server + CLI for Alpaca Trading API \u2014 trade stocks, ETFs, and crypto through AI assistants and the terminal",
-      "language": "Python",
-      "stars": 0,
-      "url": "https://github.com/vikrambtech2025-png/alpaka-mcp"
     }
   ]
 }
