@@ -1,13 +1,13 @@
 {
   "user": "vikrambtech2025-png",
-  "generated_at": "2026-12-31T14:41:29Z",
+  "generated_at": "2027-01-01T15:05:34Z",
   "stats": {
-    "repos": 13,
+    "repos": 12,
     "followers": 7,
     "following": 26,
     "stars": 0,
-    "contributions": 94,
-    "current_streak": 2,
+    "contributions": 114,
+    "current_streak": 3,
     "longest_streak": 3
   },
   "languages": [
@@ -21,11 +21,11 @@
     },
     {
       "name": "JavaScript",
-      "bytes": 297424
+      "bytes": 150282
     },
     {
       "name": "HTML",
-      "bytes": 105170
+      "bytes": 91191
     },
     {
       "name": "Dockerfile",
@@ -41,7 +41,7 @@
     },
     {
       "name": "CSS",
-      "bytes": 52391
+      "bytes": 33882
     },
     {
       "name": "C++",
@@ -67,13 +67,6 @@
       "language": "Python",
       "stars": 0,
       "url": "https://github.com/vikrambtech2025-png/production-rag"
-    },
-    {
-      "name": "kalesh-arcade",
-      "description": null,
-      "language": "JavaScript",
-      "stars": 0,
-      "url": "https://github.com/vikrambtech2025-png/kalesh-arcade"
     },
     {
       "name": "vikrambtech2025-png",
@@ -144,6 +137,13 @@
       "language": null,
       "stars": 0,
       "url": "https://github.com/vikrambtech2025-png/certificates-media"
+    },
+    {
+      "name": "alpaka-mcp",
+      "description": "MCP server + CLI for Alpaca Trading API \u2014 trade stocks, ETFs, and crypto through AI assistants and the terminal",
+      "language": "Python",
+      "stars": 0,
+      "url": "https://github.com/vikrambtech2025-png/alpaka-mcp"
     }
   ]
 }
